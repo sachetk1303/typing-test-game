@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>⌨️ Typing Speed Test</h1>
+    <div id="quote"></div>
+    <textarea id="input" placeholder="Start typing here..." disabled aria-label="Typing area"></textarea>
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">⏱ Time Left</span>
+        <span class="stat-value" id="time">60</span><span class="stat-unit">s</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">⚡ WPM</span>
+        <span class="stat-value" id="wpm">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">🎯 Accuracy</span>
+        <span class="stat-value" id="accuracy">0</span><span class="stat-unit">%</span>
+      </div>
+    </div>
+    <div class="button-group">
+      <button id="start-btn">Start Game</button>
+      <button id="stop-btn">Stop Game</button>
+    </div>
+  </div>
+  <footer>
+    <p>Made with ❤️ for fast fingers</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
